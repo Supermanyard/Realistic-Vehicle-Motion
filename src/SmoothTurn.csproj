@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>Realistic Vehicle Motion</AssemblyName>
+    <RootNamespace>SmoothTurn</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <LangVersion>7.3</LangVersion>
+    <NoWarn>CS1591;CS0649;CS0169</NoWarn>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="mscorlib"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\mscorlib.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System.Core"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Core.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System.Xml"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\System.Xml.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="ICities"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICities.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="ColossalManaged"><HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="CitiesHarmony.API"><HintPath>E:\SteamLibrary\steamapps\workshop\content\255710\1412844620\CitiesHarmony.API.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="CitiesHarmony.Harmony"><HintPath>E:\SteamLibrary\steamapps\workshop\content\255710\2040656402\CitiesHarmony.Harmony.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\uui_icon_40.png" LogicalName="SmoothTurn.Resources.uui_icon_40.png" />
+  </ItemGroup>
+</Project>
